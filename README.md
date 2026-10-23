@@ -4,6 +4,7 @@
 
 `![Random Number](https://imgs.xkcd.com/comics/random_number.png)`
 
+`[LowByte: The eMudhra Single-Byte CA Key Compromise](https://imgs.xkcd.com/comics/random_number.png)`
 
 A command line script that uses the compramised certificate values from eMudhra's incident to create new certificates that have valid chain of trust.
 
